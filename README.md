@@ -4,7 +4,7 @@ An investment calculator built with React and Vite. Enter a starting amount, how
 
 I built it as the React checkpoint project for the IT Online Learning React Essentials course (Module 7). The rest of my coursework is in [itonlinelearning-coursework](https://github.com/crouswebco-max/itonlinelearning-coursework).
 
-**Live demo:** https://crouswebco-max.github.io/react-money-builder/
+**Live demo:** https://juan-money-builder.netlify.app (on Netlify, also on [GitHub Pages](https://crouswebco-max.github.io/react-money-builder/))
 
 ![Comparing two scenarios in Money Builder](screenshots/money-builder-compare.png)
 
