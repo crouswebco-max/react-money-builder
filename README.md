@@ -6,6 +6,8 @@ I built it as the React checkpoint project for the IT Online Learning React Esse
 
 **Live demo:** https://juan-money-builder.netlify.app (on Netlify, also on [GitHub Pages](https://crouswebco-max.github.io/react-money-builder/))
 
+**Blog post:** [Building Money Builder: my first React and Vite project](https://juancrous.hashnode.dev/building-money-builder-my-first-react-and-vite-project)
+
 ![Comparing two scenarios in Money Builder](screenshots/money-builder-compare.png)
 
 ## Features
