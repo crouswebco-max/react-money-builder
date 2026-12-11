@@ -8,6 +8,8 @@ I built it as the React checkpoint project for the IT Online Learning React Esse
 
 **Blog post:** [Building Money Builder: my first React and Vite project](https://juancrous.hashnode.dev/building-money-builder-my-first-react-and-vite-project)
 
+**Video walkthrough:** https://youtu.be/GojxEky4Aho
+
 ![Comparing two scenarios in Money Builder](screenshots/money-builder-compare.png)
 
 ## Features
